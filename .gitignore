@@ -1,0 +1,48 @@
+# Virtual Environment
+
+.venv/
+venv/
+env/
+
+# Python Cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+# VS Code
+
+.vscode/
+
+# Dataset / Logs
+
+data/customer.csv
+*.log
+
+# Environment Variables
+
+.env
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Build Files
+
+dist/
+build/
+*.egg-info/
+
+# Ollama / Model Cache (optional)
+
+models/
